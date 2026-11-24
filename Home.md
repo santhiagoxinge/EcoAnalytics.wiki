@@ -14,18 +14,22 @@ El problema que motiva el proyecto es la dificultad de convertir datos dispersos
 
 El sistema contempla tres perfiles principales: **ciudadano, analista ambiental y administrador**. Cada uno accede a funciones según sus responsabilidades, desde consultar la información disponible hasta administrar estaciones, revisar datos y gestionar modelos predictivos.
 
-La implementación local utiliza una interfaz web con React y TypeScript, un backend en Java con Spring Boot y persistencia en MongoDB. La demostración incluye datos ambientales sintéticos. Sus resultados sirven para explorar el funcionamiento del software y requieren validación con datos reales antes de utilizarse como evidencia sobre condiciones ambientales.
+La implementación desplegada utiliza una interfaz web con React y TypeScript, un backend en Java con Spring Boot y persistencia en MongoDB. La demostración incluye datos ambientales sintéticos. Sus resultados sirven para explorar el funcionamiento del software y requieren validación con datos reales antes de utilizarse como evidencia sobre condiciones ambientales.
+
+### Aplicación en AWS
+
+La [demostración de EcoAnalytics](https://dsjd5zau1tr4h.cloudfront.net) utiliza una interfaz web, Java/Spring Boot y MongoDB sobre AWS. En el acceso se incluyen botones para las cuentas demo. Los datos ambientales son sintéticos.
 
 ### Guía clave
 
 - **Para comprender el propósito, las convenciones y los límites del proyecto:** consultar [1. Introducción](1.-Introducción).
+- **Para revisar la descripción general, los perfiles y los diagramas:** consultar [2. Descripción General](2.-Descripción-General).
 - **Para conocer las pantallas, los equipos y las conexiones del sistema:** consultar [3. Interfaces](https://github.com/santhiagoxinge/EcoAnalytics/wiki/3.-Interfaces).
 - **Para consultar las historias de usuario y abrir sus issues:** visitar [4. Características del sistema](https://github.com/santhiagoxinge/EcoAnalytics/wiki/4.-Características-del-sistema).
 - **Para conocer las condiciones de calidad y sus escenarios de evaluación:** consultar [5. Requisitos no funcionales](https://github.com/santhiagoxinge/EcoAnalytics/wiki/5.-Requisitos-No-funcionales).
 - **Para ubicar el repositorio del proyecto:** visitar [EcoAnalytics en GitHub](https://github.com/santhiagoxinge/EcoAnalytics).
 - **Para comprender la asignación de responsabilidades y consultar los diagramas:** visitar [Arquitectura y GRASP](Arquitectura-y-GRASP).
 - **Para repetir las pruebas de la API:** consultar [Pruebas de API con Postman](Pruebas-de-API-con-Postman).
-- **Para continuar la documentación:** la siguiente entrega podrá desarrollar la descripción general, conservando el orden de la wiki de referencia.
 
 Las 16 historias de usuario están publicadas como issues e incluyen sus criterios de aceptación y capturas de los prototipos. Los modelos corregidos de Visual Paradigm, la explicación de GRASP y las colecciones de Postman están disponibles en el repositorio, además de los archivos locales del proyecto.
 
