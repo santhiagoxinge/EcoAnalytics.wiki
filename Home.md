@@ -20,8 +20,9 @@ La implementación local utiliza una interfaz web con React y TypeScript, un bac
 
 - **Para comprender el propósito, las convenciones y los límites del proyecto:** consultar [1. Introducción](1.-Introducción).
 - **Para consultar las historias de usuario y abrir sus issues:** visitar [4. Características del sistema](https://github.com/santhiagoxinge/EcoAnalytics/wiki/4.-Características-del-sistema).
+- **Para conocer las condiciones de calidad y sus escenarios de evaluación:** consultar [5. Requisitos no funcionales](https://github.com/santhiagoxinge/EcoAnalytics/wiki/5.-Requisitos-No-funcionales).
 - **Para ubicar el repositorio del proyecto:** visitar [EcoAnalytics en GitHub](https://github.com/santhiagoxinge/EcoAnalytics).
-- **Para continuar la documentación:** las siguientes entregas podrán desarrollar la descripción general, las interfaces y los requisitos no funcionales, conservando el orden de la wiki de referencia.
+- **Para continuar la documentación:** las siguientes entregas podrán desarrollar la descripción general y las interfaces, conservando el orden de la wiki de referencia.
 
 Las 16 historias de usuario están publicadas como issues e incluyen sus criterios de aceptación y capturas de los prototipos. Los modelos de Visual Paradigm y las decisiones de diseño se conservan en los archivos locales del proyecto.
 
