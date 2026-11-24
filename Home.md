@@ -23,9 +23,11 @@ La implementación local utiliza una interfaz web con React y TypeScript, un bac
 - **Para consultar las historias de usuario y abrir sus issues:** visitar [4. Características del sistema](https://github.com/santhiagoxinge/EcoAnalytics/wiki/4.-Características-del-sistema).
 - **Para conocer las condiciones de calidad y sus escenarios de evaluación:** consultar [5. Requisitos no funcionales](https://github.com/santhiagoxinge/EcoAnalytics/wiki/5.-Requisitos-No-funcionales).
 - **Para ubicar el repositorio del proyecto:** visitar [EcoAnalytics en GitHub](https://github.com/santhiagoxinge/EcoAnalytics).
+- **Para comprender la asignación de responsabilidades y consultar los diagramas:** visitar [Arquitectura y GRASP](Arquitectura-y-GRASP).
+- **Para repetir las pruebas de la API:** consultar [Pruebas de API con Postman](Pruebas-de-API-con-Postman).
 - **Para continuar la documentación:** la siguiente entrega podrá desarrollar la descripción general, conservando el orden de la wiki de referencia.
 
-Las 16 historias de usuario están publicadas como issues e incluyen sus criterios de aceptación y capturas de los prototipos. Los modelos de Visual Paradigm y las decisiones de diseño se conservan en los archivos locales del proyecto.
+Las 16 historias de usuario están publicadas como issues e incluyen sus criterios de aceptación y capturas de los prototipos. Los modelos corregidos de Visual Paradigm, la explicación de GRASP y las colecciones de Postman están disponibles en el repositorio, además de los archivos locales del proyecto.
 
 ### Características del sistema
 
